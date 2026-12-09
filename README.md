@@ -35,7 +35,7 @@ I use GitHub for practical IT operations tools: administration scripts, network 
 
 ## Tools I Reach For
 
-[![PowerShell, Windows, Linux, Python, Flask, Git, and GitHub Actions](https://skillicons.dev/icons?i=powershell,windows,linux,python,flask,git,githubactions)](https://skillicons.dev)
+![PowerShell](https://skillicons.dev/icons?i=powershell "PowerShell") ![Windows](https://skillicons.dev/icons?i=windows "Windows") ![Linux](https://skillicons.dev/icons?i=linux "Linux") ![Python](https://skillicons.dev/icons?i=python "Python") ![Flask](https://skillicons.dev/icons?i=flask "Flask") ![Git](https://skillicons.dev/icons?i=git "Git") ![GitHub Actions](https://skillicons.dev/icons?i=githubactions "GitHub Actions")
 
 PowerShell for admin tooling, Windows/Linux for systems work, and Python when a CLI utility or web service fits better.
 
