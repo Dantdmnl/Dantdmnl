@@ -23,7 +23,7 @@ I use GitHub for practical IT operations tools: administration scripts, network 
 | ISO workflow | [sisou-runner](https://github.com/Dantdmnl/sisou-runner) | PowerShell wrapper for SuperISOUpdater that keeps ISOs on a Ventoy drive up to date. | ![sisou-runner release](https://img.shields.io/github/v/release/Dantdmnl/sisou-runner?label=&style=flat-square) |
 | Data tooling | [jsonl_search](https://github.com/Dantdmnl/jsonl_search) | Fast search for large JSONL files without loading everything into memory. | ![jsonl_search release](https://img.shields.io/github/v/release/Dantdmnl/jsonl_search?label=&style=flat-square) |
 | Web exposure checks | [site-audit](https://github.com/Dantdmnl/site-audit) | Experimental Python CLI for authorized HTTP exposure checks and URL discovery. | ![site-audit release](https://img.shields.io/github/v/release/Dantdmnl/site-audit?include_prereleases&label=&style=flat-square) |
-| Media tooling | [yt-dlp-studio](https://github.com/Dantdmnl/yt-dlp-studio) | Windows GUI for yt-dlp downloads, optional Spotify workflows, SponsorBlock, and NAS mirroring. | ![yt-dlp-studio release](https://img.shields.io/github/v/release/Dantdmnl/yt-dlp-studio?include_prereleases&label=&style=flat-square) |
+| Media tooling | [yt-dlp-studio](https://github.com/Dantdmnl/yt-dlp-studio) | Desktop app for Windows and Linux: yt-dlp downloads, optional Spotify artist releases, SponsorBlock, and NAS mirroring. [Docs](https://dantdmnl.github.io/yt-dlp-studio/) | ![yt-dlp-studio release](https://img.shields.io/github/v/release/Dantdmnl/yt-dlp-studio?include_prereleases&label=&style=flat-square) |
 
 ## How I Build
 
